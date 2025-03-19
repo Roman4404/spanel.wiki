@@ -5,4 +5,5 @@
 
 Начало работы[Link🔗](https://github.com/Roman4404/spanel/wiki/Start-work)
 
+Возникли проблемы при установке:[Link🔗](https://github.com/Roman4404/spanel/wiki/Help)
 
