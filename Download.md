@@ -38,3 +38,4 @@ python .\main.py
 8. Готово! Теперь можно пользоваться SPanel
 
 ### **Руководство по использованию программы:** [Link🔗](https://github.com/Roman4404/spanel/wiki/Start-work)
+### **Возникли проблемы при установке:**[Link🔗](https://github.com/Roman4404/spanel/wiki/Help)
