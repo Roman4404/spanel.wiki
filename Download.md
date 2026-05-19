@@ -1,6 +1,6 @@
 # Установка
 ### **1. Установка через exe файл**
-1. Скачиваем архив(zip-файл): [Link🔗](https://github.com/Roman4404/spanel/releases/tag/v0.31-alpha)
+1. Скачиваем архив(zip-файл): [Link🔗](https://github.com/Roman4404/spanel/releases/tag/v0.4-alpha)
 2. Распаковываем архив
 3. **Не вынимая ничего из архива**, запускаем main.exe
 4. Завершаем установку
