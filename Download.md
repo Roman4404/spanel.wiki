@@ -1,11 +1,10 @@
+Последний релиз: [v0.4 (Alpha)](https://github.com/Roman4404/spanel/releases/tag/v0.4-alpha)
+
 # Установка
 ### **1. Установка через exe файл**
-1. Скачиваем архив(zip-файл): [Link🔗](https://github.com/Roman4404/spanel/releases/tag/v0.4-alpha)
-2. Распаковываем архив
-3. **Не вынимая ничего из архива**, запускаем main.exe
-4. Завершаем установку
-5. Запускаем main.exe заново
-6. Готово! Теперь можно пользоваться SPanel
+1. Скачиваем установщик(exe-файл): [spanel_setup.exe](https://github.com/Roman4404/spanel/releases/download/v0.4-alpha/spanel_setup.exe)
+2. Запускаем spanel_setup.exe
+3. Готово! Теперь можно пользоваться SPanel
 
 ### **2. Установка исходного кода**
 0. Проверить что версия python 3.9 < версия python < 3.13 
